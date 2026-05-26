@@ -19,6 +19,38 @@ Gosto de explorar como psicologia e tecnologia podem trabalhar juntas para criar
 - Figma
 - UI/UX
 
+# 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poliana-sm&theme=github_dark"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=poliana-sm&theme=github_dark"/>
+
+</div>
+
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poliana-sm&theme=github_dark"/>
+
+</div>
+
+# 🔥 Sequência de Contribuições
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=poliana-sm&theme=tokyonight&hide_border=false"/>
+
+</div>
+
+# 💻 Visitantes do Perfil
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=poliana-sm&color=blue&style=for-the-badge"/>
+
+</div>
+
 ## Objetivos
 
 Desenvolver projetos frontend criativos, funcionais e centrados no usuário.
