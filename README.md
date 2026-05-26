@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou a Poliana 👋
 
-<!--
-**poliana-sm/poliana-sm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Psicologia  
+💻 Atualmente estudando desenvolvimento Frontend no curso Transforme-se - PROA  
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de explorar como psicologia e tecnologia podem trabalhar juntas para criar experiências digitais mais humanas e acessíveis. Fora da psicologia e da tecnologia, gosto de leitura, museus, cinema e artes em geral.
+
+## 📚 Linguagens em aprendizado
+
+- HTML5
+- CSS3
+- JavaScript
+- Java
+
+## 🎨 Ferramentas e áreas de estudo
+
+- Figma
+- UI/UX
+
+## Objetivos
+
+Desenvolver projetos frontend criativos, funcionais e centrados no usuário.
